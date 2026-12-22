@@ -9,7 +9,7 @@ int i=0;int j=0;
                 i++;
                 j++;
                 count++;
-            }else{
+            }else if(g[i] >= s[j]){
                 j++;
             }
         }
