@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/MOHAN-V-ARYA/Leetcode-Solution/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/MOHAN-V-ARYA/Leetcode-Solution/tree/master/0031-next-permutation) |
 | [0035-search-insert-position](https://github.com/MOHAN-V-ARYA/Leetcode-Solution/tree/master/0035-search-insert-position) |
+| [0041-first-missing-positive](https://github.com/MOHAN-V-ARYA/Leetcode-Solution/tree/master/0041-first-missing-positive) |
 | [0055-jump-game](https://github.com/MOHAN-V-ARYA/Leetcode-Solution/tree/master/0055-jump-game) |
 | [0066-plus-one](https://github.com/MOHAN-V-ARYA/Leetcode-Solution/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/MOHAN-V-ARYA/Leetcode-Solution/tree/master/0075-sort-colors) |
@@ -164,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/MOHAN-V-ARYA/Leetcode-Solution/tree/master/0013-roman-to-integer) |
+| [0041-first-missing-positive](https://github.com/MOHAN-V-ARYA/Leetcode-Solution/tree/master/0041-first-missing-positive) |
 | [0128-longest-consecutive-sequence](https://github.com/MOHAN-V-ARYA/Leetcode-Solution/tree/master/0128-longest-consecutive-sequence) |
 | [0141-linked-list-cycle](https://github.com/MOHAN-V-ARYA/Leetcode-Solution/tree/master/0141-linked-list-cycle) |
 | [0169-majority-element](https://github.com/MOHAN-V-ARYA/Leetcode-Solution/tree/master/0169-majority-element) |
