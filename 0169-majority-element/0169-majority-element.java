@@ -15,5 +15,26 @@ class Solution {
 
         }
         return max;
+
+/*
+sbove my code is O(n) but to optimize space complexity use below code 
+current space complexity O(n) 
+Boyer-Moore Voting Algorithm ($O(n)$ Time, $O(1)$ Space)
+int candidate = 0;
+        int count = 0;
+
+        for (int num : nums) {
+            if (count == 0) {
+                candidate = num;
+            }
+            
+            if (num == candidate) {
+                count++;
+            } else {
+                count--;
+            }
+        }
+
+        return candidate;*/
     }
 }
