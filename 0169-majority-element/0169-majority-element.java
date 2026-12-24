@@ -1,19 +1,19 @@
 class Solution {
     public int majorityElement(int[] nums) {
-        int count = 0;
-        int c = 0;
+        int max=0,n_2=nums.length/2;
+        Map<Integer,Integer> map=new HashMap<>();
 
         for(int num : nums){
-            if(count == 0){
-                c = num;
+            if(map.containsKey(num)){
+                map.put(num,map.get(num)+1);
+            }else{
+                map.put(num,1);
             }
 
-            if(num == c)
-                count++;
-            else
-                count--;
-        }
+            if(map.get(num) > n_2)max=num;
 
-        return c;
+
+        }
+        return max;
     }
 }
